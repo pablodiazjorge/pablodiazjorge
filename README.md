@@ -7,16 +7,16 @@ I build tools for AI coding agents and measure, with preregistered studies, what
 
 #### Now
 
-- **[rea-lab](https://github.com/pablodiazjorge/rea-lab)**: evaluation harness for coding agents doing reverse engineering on Windows.
-  5 preregistered studies with Claude Code (482 runs), deterministic grading (no LLM judge), paired statistics.
-  Headline: rea did not raise the solve rate and roughly doubled cost. [Study 1 →](https://github.com/pablodiazjorge/rea-lab/tree/main/writeups/2026-10-study-1)
-- **[rea](https://github.com/morluto/rea)** contributor: 14 merged pull requests in native-Windows verification, setup, Ghidra and MCP server tests.
+- **[a11y-mcp-bench](https://github.com/pablodiazjorge/a11y-mcp-bench)** (work in progress): does an accessibility MCP server help a coding agent fix WCAG defects in an Angular app, and at what cost?
+  Three conditions (no server, the project's own server, a third-party one), 57 seeded defects as patches, graded by hidden tests with no LLM judge, isolated runs, 17 ADRs. The server it measures is on npm: [wcag-evidence-mcp](https://www.npmjs.com/package/wcag-evidence-mcp).
+- **[rea](https://github.com/morluto/rea)** contributor: 15 merged pull requests in native-Windows verification, setup, Ghidra and MCP server tests.
   [My pull requests →](https://github.com/morluto/rea/pulls?q=is%3Apr+author%3Apablodiazjorge)
 
 #### Selected work
 
 | Project | What it shows |
 |---|---|
+| [rea-lab](https://github.com/pablodiazjorge/rea-lab) | Closed series of 5 preregistered studies with Claude Code (482 runs) and deterministic grading: rea did not raise the solve rate and roughly doubled cost. [Study 1 →](https://github.com/pablodiazjorge/rea-lab/tree/main/writeups/2026-10-study-1) |
 | [impact-radius](https://github.com/pablodiazjorge/impact-radius) | Claude Code mod that holds risky shell commands, CI on Windows/macOS/Linux, WCAG AAA pane |
 | [gym-log](https://github.com/pablodiazjorge/gym-log) | Angular 22 zoneless + signals, 303 tests, ESLint, ADRs |
 | [Candle AI](https://github.com/pablodiazjorge/candle-ai) | Angular 22, Web Workers, IndexedDB, Lightweight Charts, 243 tests |
